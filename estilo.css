@@ -111,6 +111,8 @@ section[id], footer[id] { scroll-margin-top: var(--barra); }
 .nota-cabeza { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); column-gap: var(--m); align-items: end; margin-bottom: 30px; }
 .nota-cabeza > .k { grid-column: 1 / -1; color: var(--gris); }
 .nota-cabeza h2 { grid-column: 1; margin: 14px 0 0; max-width: 14ch; font-size: min(9.4vw, 170px); }
+/* la entrega de la corona: sección sin número después de Punta Cana, con el título más chico que un capítulo */
+.nota-cabeza h2.chica { font-size: min(6.4vw, 116px); }
 .bajada { grid-column: 2; display: grid; gap: 8px; margin-bottom: .5em; padding-top: 12px; border-top: 2px solid var(--tinta); }
 .bajada > p:first-child { font-size: 20px; line-height: 1.32; text-wrap: pretty; }
 
@@ -272,6 +274,7 @@ section[id], footer[id] { scroll-margin-top: var(--barra); }
   .nota { padding: 64px var(--m) 28px; }
   .nota-cabeza { grid-template-columns: 1fr; margin-bottom: 22px; }
   .nota-cabeza h2 { font-size: 13.4vw; }
+  .nota-cabeza h2.chica { font-size: 10.6vw; }
   .bajada { grid-column: 1; margin: 20px 0 0; }
   .bajada > p:first-child { font-size: 18px; }
   .aureo, .aureo.espejo { grid-template-columns: 1fr 1fr; grid-template-rows: none; aspect-ratio: auto; }
